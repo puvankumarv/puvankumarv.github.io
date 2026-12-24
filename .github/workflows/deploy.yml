@@ -2,7 +2,7 @@ name: Deploy site
 
 on:
   push:
-    branches: [main]
+    branches: [mani]
   workflow_dispatch:
 
 permissions:
